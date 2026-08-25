@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Wenjun Feng"
 title_separator          : "-"
 name                     : &name "Wenjun Feng"
-description              : &description "Ph.D. student at Zhongguancun Academy researching self-evolving LLM agents and code intelligence"
+description              : &description "Ph.D. student at Zhongguancun Academy researching self-evolving LLM agents and recursive self-improvement"
 url                      : https://USTCKevinF.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"

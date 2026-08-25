@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student at **Zhongguancun Academy (ZGCA)**. My research focuses on large language model agents and code intelligence, especially self-evolving agents that learn from successful and failed trajectories, improve through execution feedback, and use tools to solve complex tasks.
+I am a Ph.D. student at **Zhongguancun Academy (ZGCA)**, advised by Prof. Jiyan He and Prof. Qi Liu. My research focuses on large language model agents and recursive self-improvement (RSI), especially self-evolving agents that learn from successful and failed trajectories, improve through execution feedback, and use tools to solve complex tasks.
 
 Before starting my doctoral studies, I worked as a research intern in the AGI Department at ZGCA and in the Machine Learning Group at Microsoft Research Asia. I received my B.S. in Data Science and Big Data Technology from the University of Science and Technology of China (USTC).
 
@@ -17,7 +17,7 @@ Beyond research, I am a co-founder of [LLMQuant](https://llmquant.com) and the f
 
 - Self-evolving LLM agents
 - Reinforcement learning for agents
-- Code intelligence and automated R&D
+- Recursive self-improvement (RSI) for LLM agents
 - Tool-augmented reasoning and self-correction
 
 ## Selected Publications
